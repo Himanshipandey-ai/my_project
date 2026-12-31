@@ -11,7 +11,12 @@ import plans from './utils/plans.js';
 
 const app = express();
 
-app.use(cors()); // lets the React site call this server
+app.use(cors({
+  origin: [
+    "https://vercel.com/himanshipandey-ai/my-project/Ar2xk4bhFirPmzVbrAFTm39mUM2n"
+  ],
+  credentials:true
+})); // lets the React site call this server
 app.use(express.json()); // reads JSON from the request into req.body
 
 app.get('/api/plans', (req, res) => res.json(plans));
