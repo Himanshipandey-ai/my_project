@@ -21,6 +21,10 @@ app.use('/api/payments', paymentRoutes);
 app.use('/api/drivers', driverRoutes);
 app.use('/api/admin', adminRoutes);
 
+app.get("/",(req,res)=>{
+  res.status(200).json({message:"Quick ride backend is running !!!"})
+});
+
 app.use((req, res) => {
   res.status(404).json({ message: 'This address does not exist.' });
 });
@@ -48,8 +52,6 @@ const port = process.env.PORT || 5000;
 await connectDB();
 
  
-app.get("/",(req,res)=>{
-  res.status(200).json({message:"Quick ride backend is running !!!"})
-});
+
 
 app.listen(port, () => console.log(`Server running on http://localhost:${port}`));
