@@ -43,5 +43,9 @@ app.use((err, req, res, next) => {
 
 const port = process.env.PORT || 5000;
 
+app.get("/",(req,res)=>{
+  res.send("Quick ride backend is running")
+});
+
 await connectDB();
 app.listen(port, () => console.log(`Server running on http://localhost:${port}`));
