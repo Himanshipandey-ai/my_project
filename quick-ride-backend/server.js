@@ -13,7 +13,8 @@ const app = express();
 
 app.use(cors({
   origin: [
-    "https://vercel.com/himanshipandey-ai/my-project/Ar2xk4bhFirPmzVbrAFTm39mUM2n"
+    // "https://vercel.com/himanshipandey-ai/my-project/Ar2xk4bhFirPmzVbrAFTm39mUM2n"
+    "https://my-project-nu-sand-96.vercel.app/"
   ],
   credentials:true
 })); // lets the React site call this server
